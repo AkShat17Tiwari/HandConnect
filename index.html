@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Akshat Tiwari">
     <title>Advanced Hand Tracking AR</title>
     
     <!-- MediaPipe Hands CDN -->
@@ -143,6 +144,37 @@
             text-shadow: 0 0 10px white;
         }
 
+        /* Developer Credit */
+        .dev-credit {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            z-index: 150;
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        .dev-credit:hover {
+            color: white;
+            border-color: var(--accent);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .dev-credit span {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
         /* Start Overlay */
         #startOverlay {
             position: absolute;
@@ -210,6 +242,11 @@
         <button class="theme-btn" data-theme="Ocean">Ocean</button>
         <button class="theme-btn" data-theme="Galaxy">Galaxy</button>
     </div>
+
+    <!-- Developer Impression -->
+    <a href="https://github.com/AkShat17Tiwari" target="_blank" class="dev-credit">
+        Developed by <span>Akshat Tiwari</span>
+    </a>
 
 <script>
 /** 
